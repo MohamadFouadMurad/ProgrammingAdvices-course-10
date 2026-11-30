@@ -425,5 +425,6 @@ FodyWeavers.xsd
 *.cab
 *.msi
 *.msix
+0
 *.msm
 *.msp
